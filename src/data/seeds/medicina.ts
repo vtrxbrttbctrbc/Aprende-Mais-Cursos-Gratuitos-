@@ -1,0 +1,30 @@
+import { simpleCourse } from "./simple";
+
+export const MEDICINE_SEED = simpleCourse({
+  id: "medicina",
+  area: "Ciências da Saúde",
+  category: "Medicina, Semiologia e Segurança do Paciente",
+  name: "Medicina e Saúde",
+  shortTitle: "Saúde e Prática Segura",
+  title: "Medicina e Saúde: Semiologia e Prática Segura",
+  description: "Anatomia, fisiologia, semiologia, raciocínio clínico e segurança do paciente em estudos de caso.",
+  longDescription: "Formação avançada de conhecimento técnico para observar sinais, organizar informações e reconhecer situações de encaminhamento. Os casos são fictícios e não substituem graduação, estágio supervisionado, diagnóstico médico ou acompanhamento de equipe habilitada.",
+  level: "Avançado",
+  objectives: ["Relacionar anatomia e fisiologia a sinais observáveis.", "Estruturar anamnese, observação clínica e raciocínio seguro.", "Reconhecer sinais de alerta e encaminhamentos.", "Analisar medicamentos, interações e segurança do paciente."],
+  prerequisites: ["Formação de nível médio completo ou equivalente para leitura técnica.", "O curso não habilita diagnóstico, prescrição ou exercício da medicina."],
+  competencies: ["Observação clínica sistemática.", "Anamnese estruturada e sinais de alerta.", "Fundamentos de fisiopatologia e farmacologia.", "Comunicação de risco, documentação e rede de cuidado."],
+  professionalProfile: "Estudante ou profissional de saúde em formação que deseja aprofundar semiologia e segurança, sempre com supervisão.",
+  certificateNote: "Este certificado não é diploma, registro profissional nem autorização para diagnosticar ou prescrever.",
+  referenceIds: ["saude-medication", "saude-communication"],
+  legacyPrefix: "med-",
+  legacyModuleCount: 6,
+  pace: { lesson: 75, activity: 90, assessment: 45, project: 540 },
+  modules: [
+    { title: "Fundamentos de Saúde e Segurança", disciplines: ["Fundamentos e Limites", "Homeostase e Sistemas", "Privacidade e Encaminhamento"] },
+    { title: "Sistemas e Sinais Vitais", disciplines: ["Cardiovascular, Respiratório e Nervoso", "Digestório, Renal e Sinais Vitais", "Anamnese e Exame"] },
+    { title: "Raciocínio Clínico e Urgências", disciplines: ["Avaliação e Prioridade", "Reconhecimento de Emergências", "Comunicação e Rede"] },
+    { title: "Doenças, Prevenção e Farmacologia", disciplines: ["Doenças Frequentes", "Saúde Mental e Prevenção", "Farmacologia Segura"] },
+    { title: "Segurança do Paciente e Evidências", disciplines: ["Medicamentos e Efeitos", "Erros e Barreiras", "Qualidade e Evidências"] },
+    { title: "Comunicação e Projeto Integrador", disciplines: ["História Clínica e Consentimento", "Continuidade do Cuidado", "Estudo de Caso Integrador"] },
+  ],
+});
