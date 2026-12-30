@@ -1,0 +1,445 @@
+import type { Course, Lesson, Module } from "./types";
+
+function lesson(id: string, title: string, minutes: number, blocks: Lesson["blocks"]): Lesson {
+  return { id, title, minutes, blocks };
+}
+
+const modules: Module[] = [
+  {
+    id: "dub-m1",
+    number: 1,
+    title: "Fundamentos da dublagem",
+    description: "Entenda o ofício, ouça com atenção e prepare a voz antes de gravar.",
+    lessons: [
+      lesson("dub-m1-l1", "O que é dublagem", 11, [
+        { type: "p", text: "Dublagem é a substituição da fala original por uma nova interpretação gravada em outro idioma ou por um novo dublador. O objetivo é construir uma fala que funcione com a imagem, o personagem e o ritmo da cena." },
+        { type: "h", text: "Dublagem não é apenas ler em voz alta" },
+        { type: "p", text: "O dublador precisa observar os movimentos da boca, as pausas, a emoção e o que o personagem quer comunicar. A fala nova deve parecer natural dentro da cena, sem soar como uma leitura isolada." },
+        { type: "list", items: [
+          "Dublagem substitui a fala pelo som do novo personagem;",
+          "Legendagem apresenta o texto na tela e mantém a fala original;",
+          "Os dois formatos usam o roteiro e a imagem como ponto de partida.",
+        ] },
+        { type: "tip", text: "Assista à cena sem som por alguns segundos e depois com som. Observe como a imagem ajuda a entender a intenção antes de gravar." },
+      ]),
+      lesson("dub-m1-l2", "A voz como instrumento", 12, [
+        { type: "p", text: "A voz é produzida com respiração, vibração das cordas vocais e ressonância no corpo. Postura, tensão e hábitos de fala também influem no resultado." },
+        { type: "h", text: "Três elementos para observar" },
+        { type: "list", items: [
+          "Respiração: o ar precisa circular sem força excessiva;",
+          "Articulação: as palavras devem ser compreensíveis;",
+          "Ressonância: o som pode soar mais aberto ou mais próximo, conforme a cena.",
+        ] },
+        { type: "p", text: "Não é necessário forçar o volume para soar profissional. Uma fala bem apoiada e clara costuma funcionar melhor que gritos ou tensão na garganta." },
+        { type: "tip", text: "Grave uma frase curta em três volumes diferentes e ouça qual mantém a clareza sem apertar a voz." },
+      ]),
+      lesson("dub-m1-l3", "Ouvir antes de falar", 12, [
+        { type: "p", text: "Antes de gravar, escute a cena completa. Identifique quem fala, o que acontece ao redor e qual é a relação entre os personagens." },
+        { type: "h", text: "Perguntas para analisar a cena" },
+        { type: "list", items: [
+          "O personagem está calmo, com medo, com raiva ou com pressa?;",
+          "O que ele quer obter com esta fala?;",
+          "Há uma pausa, uma resposta ou uma mudança de intenção?;",
+          "A fala precisa soar próxima ou distante da câmera?",
+        ] },
+        { type: "p", text: "A análise não procura uma única resposta certa. Ela ajuda você a tomar decisões conscientes antes de gravar." },
+        { type: "tip", text: "Marque no texto as pausas e as palavras importantes. Isso evita interrupções e ajuda a manter o pensamento da cena." },
+      ]),
+      lesson("dub-m1-l4", "Preparação da leitura", 11, [
+        { type: "p", text: "Aqueça a voz com uma leitura leve e faça exercícios de dicção antes da gravação. O objetivo é sair do automático e entrar na cena." },
+        { type: "h", text: "Rotina de dez minutos" },
+        { type: "list", items: [
+          "Dois minutos de respiração tranquila;",
+          "Dois minutos de leitura em voz alta;",
+          "Dois minutos para articular consoantes e vogais;",
+          "Quatro minutos para ler a cena com intenção.",
+        ] },
+        { type: "p", text: "Beba água e evite forçar a voz se houver dor ou rouquidão persistente. Nesses casos, procure orientação profissional." },
+        { type: "tip", text: "Leia o roteiro em voz alta antes de ouvir a referência. Sua interpretação inicial pode ser diferente e ainda assim ser útil." },
+      ]),
+    ],
+  },
+  {
+    id: "dub-m2",
+    number: 2,
+    title: "Técnica vocal e personagem",
+    description: "Trabalhe respiração, dicção, ritmo e timbre para construir personagens críveis.",
+    lessons: [
+      lesson("dub-m2-l1", "Respiração e apoio", 13, [
+        { type: "p", text: "A respiração diafragmática permite usar o ar com mais controle. Em vez de encher apenas o peito, observe o abdômen se expandir suavemente ao inspirar." },
+        { type: "h", text: "Exercício simples" },
+        { type: "list", items: [
+          "Inspire pelo nariz em três tempos;",
+          "Expire devagar enquanto diz um som longo e estável;",
+          "Mantenha ombros e mandíbula relaxados;",
+          "Repita sem prender a respiração.",
+        ] },
+        { type: "p", text: "O apoio vocal não é gritar. É distribuir o ar de forma eficiente para manter a fala clara e confortável." },
+        { type: "tip", text: "Se sentir tontura ou aperto, pare e respire normalmente. Não force o exercício." },
+      ]),
+      lesson("dub-m2-l2", "Articulação e dicção", 12, [
+        { type: "p", text: "Dicção é a clareza com que as palavras são pronunciadas. Em dublagem, a articulação ajuda o público a entender a fala mesmo com pouco espaço para cada palavra." },
+        { type: "h", text: "Exercícios de dicção" },
+        { type: "list", items: [
+          "Repita sílabas com consoantes diferentes;",
+          "Leia frases curtas sem engolir o final das palavras;",
+          "Exagere um pouco a articulação nos exercícios, depois volte ao natural;",
+          "Grave e ouça para identificar sons abafados.",
+        ] },
+        { type: "p", text: "Não exagere todos os sons na gravação final. A dicção deve ser clara, mas a fala continua sendo falada por uma pessoa." },
+        { type: "tip", text: "Grave uma palavra longa e ouça se as últimas sílabas estão sendo perdidas." },
+      ]),
+      lesson("dub-m2-l3", "Ritmo e pausa", 12, [
+        { type: "p", text: "Ritmo é a organização do tempo da fala. Pausas podem separar ideias, criar suspense ou dar espaço para a reação de outro personagem." },
+        { type: "h", text: "Leia com intenção" },
+        { type: "p", text: "Marque no roteiro onde há uma pausa, uma hesitação ou uma mudança de pensamento. Depois grave duas versões: uma mais rápida e outra mais pausada, ouvindo qual serve melhor à cena." },
+        { type: "example", title: "Mesma fala, dois ritmos", lines: [
+          "Versão A: “Não sei. Não sei o que dizer.”",
+          "Versão B: “Não… sei. Não sei o que dizer.”",
+        ] },
+        { type: "tip", text: "Uma pausa bem-posicionada pode comunicar mais que várias palavras extras." },
+      ]),
+      lesson("dub-m2-l4", "Voz e personagem", 13, [
+        { type: "p", text: "Timbre, volume, velocidade e articulação ajudam a construir um personagem. Você pode usar a própria voz como base sem imitar alguém." },
+        { type: "h", text: "Construa com pequenas escolhas" },
+        { type: "list", items: [
+          "Escolha um timbre confortável para o personagem;",
+          "Defina se a fala será lenta, rápida ou alternada;",
+          "Observe o espaço que o personagem ocupa na cena;",
+          "Mude uma característica por vez para não perder a naturalidade.",
+        ] },
+        { type: "p", text: "Evite caricaturas que usem estereótipos. Um personagem interessante vem de escolhas específicas e coerentes." },
+        { type: "tip", text: "Grave o mesmo texto com duas vozes diferentes e compare qual transmite melhor a personalidade desejada." },
+      ]),
+    ],
+  },
+  {
+    id: "dub-m3",
+    number: 3,
+    title: "Sincronia e trabalho com imagem",
+    description: "Sincronize a fala com a boca, o tempo da cena e a emoção do personagem.",
+    lessons: [
+      lesson("dub-m3-l1", "Sincronia labial", 14, [
+        { type: "p", text: "Sincronia labial é o ajuste entre os sons da fala e os movimentos da boca na tela. Ela ajuda a tornar a dublagem crível, especialmente em cenas de primeiros planos." },
+        { type: "h", text: "Como praticar" },
+        { type: "list", items: [
+          "Assista a cena e observe as aberturas da boca;",
+          "Identifique palavras que pedem boca aberta ou fechada;",
+          "Ajuste a pronúncia sem atrasar toda a frase;",
+          "Grave e compare com a imagem.",
+        ] },
+        { type: "p", text: "A sincronia não precisa ser perfeita em todas as palavras. O mais importante é que a fala pareça pertencer ao movimento e ao ritmo da cena." },
+        { type: "tip", text: "Comece com uma frase curta. A sincronia em trechos maiores fica mais fácil depois que você domina o básico da cena." },
+      ]),
+      lesson("dub-m3-l2", "Tempo de fala e edição", 13, [
+        { type: "p", text: "O tempo da fala precisa respeitar os cortes, as pausas e as reações da imagem. Uma fala pode ser encurtada, mas não deve parecer cortada de forma brusca." },
+        { type: "h", text: "Ajuste com intenção" },
+        { type: "list", items: [
+          "Observe onde a cena permite uma pausa maior;",
+          "Reduza palavras redundantes, se necessário;",
+          "Mantenha a intenção da fala original;",
+          "Ouça o resultado com a imagem, não só sozinho.",
+        ] },
+        { type: "p", text: "Edição e dublagem trabalham juntas. O dublador e o editor precisam conversar para encontrar o melhor tempo." },
+        { type: "tip", text: "Se uma frase não cabe, reescreva a leitura antes de acelerar demais a voz." },
+      ]),
+      lesson("dub-m3-l3", "Emoção e subtexto", 13, [
+        { type: "p", text: "Emoção é o que o personagem sente; subtexto é o que ele pode estar comunicando sem dizer diretamente. A dublagem trabalha as duas camadas." },
+        { type: "h", text: "Não exagere a emoção" },
+        { type: "p", text: "Uma fala triste não precisa ser cantada nem uma fala brava precisa ser gritada. Observe o comportamento, o contexto e a relação com o outro personagem." },
+        { type: "list", items: [
+          "O que muda na voz quando a fala avança?;",
+          "Há uma tentativa de esconder algo?;",
+          "A reação do outro personagem muda a sua fala?",
+        ] },
+        { type: "tip", text: "Grave uma versão contida e outra intensa. A diferença pode revelar mais que adicionar volume." },
+      ]),
+      lesson("dub-m3-l4", "Direção e retorno", 12, [
+        { type: "p", text: "A direção de dublagem orienta a interpretação, o ritmo e a sincronia. Receber retorno faz parte do trabalho e não precisa ser interpretado como crítica pessoal." },
+        { type: "h", text: "Como usar o retorno" },
+        { type: "list", items: [
+          "Ouça com atenção o que foi pedido;",
+          "Faça uma nova gravação focando na orientação;",
+          "Compare as versões e explique o que mudou;",
+          "Pergunte quando tiver dúvida sobre a intenção.",
+        ] },
+        { type: "p", text: "Nem toda sugestão precisa ser aceita de forma literal. Converse para entender o objetivo e chegar a uma escolha compartilhada." },
+        { type: "tip", text: "Anote as orientações da sessão para não repetir o mesmo erro na próxima gravação." },
+      ]),
+    ],
+  },
+  {
+    id: "dub-m4",
+    number: 4,
+    title: "Gravação e estúdio",
+    description: "Configure um espaço simples para gravar com clareza, segurança e qualidade técnica.",
+    lessons: [
+      lesson("dub-m4-l1", "Equipamento básico", 12, [
+        { type: "p", text: "Para começar, você pode usar um microfone USB, fones de ouvido e um computador. O equipamento importa, mas a técnica e o ambiente também fazem diferença." },
+        { type: "h", text: "Itens úteis" },
+        { type: "list", items: [
+          "Microfone com cabo ou conexão USB;",
+          "Fones para ouvir sem vazamento de som;",
+          "Programa de gravação e edição de áudio;",
+          "Filtro antipop e suporte para o microfone.",
+        ] },
+        { type: "p", text: "Não é necessário comprar tudo de uma vez. Teste o que já tem e melhore o equipamento conforme as necessidades." },
+        { type: "tip", text: "Faça uma gravação de teste antes da sessão principal e ouça em fones e em outro dispositivo." },
+      ]),
+      lesson("dub-m4-l2", "Ambiente e ruído", 13, [
+        { type: "p", text: "Um ambiente com muitas superfícies duras pode criar eco. Cortinas, tapetes, estantes e panos de tecido ajudam a reduzir reflexos." },
+        { type: "h", text: "Reduza interferências" },
+        { type: "list", items: [
+          "Desligue ventilador, ar-condicionado e notificações;",
+          "Afaste-se de janelas e portas durante a gravação;",
+          "Use cortinas ou mantas para suavizar o eco;",
+          "Grave em um cômodo menor, se possível.",
+        ] },
+        { type: "p", text: "Não use materiais inflamáveis e mantenha o ambiente ventilado e seguro." },
+        { type: "tip", text: "Grave alguns segundos de silêncio antes da fala. Isso ajuda na edição e na identificação de ruído." },
+      ]),
+      lesson("dub-m4-l3", "Técnica de gravação", 14, [
+        { type: "p", text: "Mantenha uma distância consistente do microfone e use o filtro antipop para reduzir estalos de consoantes como ‘p’ e ‘b’." },
+        { type: "h", text: "Nível de gravação" },
+        { type: "list", items: [
+          "Fale com volume natural, sem se aproximar ou afastar sem necessidade;",
+          "Evite que o medidor de entrada entre em saturação;",
+          "Grave algumas tentativas e escolha a mais clara;",
+          "Não amplifique exageradamente um áudio com ruído.",
+        ] },
+        { type: "p", text: "A gravação deve preservar a fala e permitir edição sem perder qualidade." },
+        { type: "tip", text: "Se o som estourar, diminua a entrada antes de gravar novamente. Não tente consertar tudo no volume final." },
+      ]),
+      lesson("dub-m4-l4", "Edição e cópia de segurança", 13, [
+        { type: "p", text: "Na edição, remova ruídos indesejados, ajuste pausas e iguale o volume entre gravações. O objetivo é um áudio limpo, não uma voz artificial." },
+        { type: "h", text: "Rotina de segurança" },
+        { type: "list", items: [
+          "Faça cópias das gravações originais;",
+          "Use nomes de arquivos claros e datados;",
+          "Salve uma cópia de segurança em outro dispositivo;",
+          "Revise o áudio final com a imagem.",
+        ] },
+        { type: "p", text: "Redução de ruído e normalização de volume podem ajudar, mas não substituem uma boa gravação." },
+        { type: "tip", text: "Antes de entregar, ouça o arquivo do início ao fim em volume moderado." },
+      ]),
+    ],
+  },
+  {
+    id: "dub-m5",
+    number: 5,
+    title: "Prática e portfólio",
+    description: "Coloque a técnica em prática com exercícios de monólogo, diálogo e personagem.",
+    lessons: [
+      lesson("dub-m5-l1", "Exercício de monólogo", 15, [
+        { type: "p", text: "Escolha um trecho curto de uma cena e grave três tentativas. Na primeira, foque na dicção; na segunda, no ritmo; na terceira, na emoção." },
+        { type: "h", text: "O que observar" },
+        { type: "list", items: [
+          "As palavras estão claras?;",
+          "As pausas fazem sentido?;",
+          "A voz mantém a intenção da cena?;",
+          "Há tensão ou pressa excessiva?",
+        ] },
+        { type: "p", text: "Não procure a gravação perfeita. Compare as tentativas e anote o que funciona e o que precisa melhorar." },
+        { type: "tip", text: "Grave sem assistir à imagem por alguns segundos para ouvir apenas a sua fala." },
+      ]),
+      lesson("dub-m5-l2", "Exercício de diálogo", 15, [
+        { type: "p", text: "Grave dois personagens respondendo um ao outro. Ouça a fala do parceiro antes de responder para criar uma interação natural." },
+        { type: "h", text: "Regras do exercício" },
+        { type: "list", items: [
+          "Não comece a falar antes da pausa do outro;",
+          "Mantenha a intenção de cada personagem;",
+          "Observe se as vozes se diferenciam sem soar como caricaturas;",
+          "Grave o diálogo completo antes de editar.",
+        ] },
+        { type: "p", text: "Diálogo é escuta e resposta. A qualidade da sua fala depende também da sua atenção ao parceiro." },
+        { type: "tip", text: "Se gravar sozinho, use fones e alterne os papéis em sessões diferentes." },
+      ]),
+      lesson("dub-m5-l3", "Exercício de personagens", 14, [
+        { type: "p", text: "Use o mesmo texto para criar duas vozes diferentes. Isso treina timbre, ritmo e personagem sem depender de uma cena complexa." },
+        { type: "h", text: "Mude uma variável por vez" },
+        { type: "list", items: [
+          "Primeira versão: timbre e volume;",
+          "Segunda versão: velocidade e pausas;",
+          "Terceira versão: articulação e intenção;",
+          "Compare qual escolha transmitiu melhor a personalidade.",
+        ] },
+        { type: "p", text: "Não precisa inventar uma voz exagerada. Pequenas diferenças bem trabalhadas costumam funcionar melhor que exagero." },
+        { type: "tip", text: "Grave um nome e uma frase simples para cada personagem antes de gravar o texto completo." },
+      ]),
+      lesson("dub-m5-l4", "Portfólio e carreira", 13, [
+        { type: "p", text: "Um portfólio de dublagem reúne amostras curtas de diferentes personagens e estilos. Priorize áudio claro e bem editado." },
+        { type: "h", text: "O que incluir" },
+        { type: "list", items: [
+          "Uma amostra de personagem principal;",
+          "Uma amostra de diálogo ou emoção;",
+          "Uma amostra com sincronia labial;",
+          "Contato profissional e endereço do portfólio, quando aplicável.",
+        ] },
+        { type: "p", text: "Divulgue apenas materiais que você tem autorização para compartilhar. Pesquise editais e oportunidades com atenção às condições." },
+        { type: "tip", text: "Atualize suas amostras conforme evolui. O portfólio deve mostrar o seu trabalho atual." },
+      ]),
+    ],
+  },
+  {
+    id: "dub-m6",
+    number: 6,
+    title: "Revisão e profissionalismo",
+    description: "Revise as gravações, proteja a voz e entenda os cuidados de uma produção séria.",
+    lessons: [
+      lesson("dub-m6-l1", "Revisão das gravações", 13, [
+        { type: "p", text: "Revise cada tentativa comparando clareza, ritmo, sincronia e emoção. Escolha a versão que melhor serve à cena, não apenas a mais intensa." },
+        { type: "h", text: "Lista de verificação" },
+        { type: "list", items: [
+          "Há estalos, ruídos ou saturação?;",
+          "A fala está compreensível?;",
+          "A sincronia acompanha a imagem?;",
+          "A emoção parece natural?",
+        ] },
+        { type: "p", text: "Depois da edição, faça uma escuta final completa. Pequenos detalhes podem passar despercebidos na gravação." },
+        { type: "tip", text: "Se uma versão estiver melhor em uma parte e pior em outra, grave novamente em vez de colar pedaços sem necessidade." },
+      ]),
+      lesson("dub-m6-l2", "Cuidado com a voz", 12, [
+        { type: "p", text: "A voz precisa de descanso, hidratação e uso consciente. Gritar, forçar a garganta ou gravar com dor pode piorar o problema." },
+        { type: "h", text: "Hábitos saudáveis" },
+        { type: "list", items: [
+          "Beba água ao longo do dia;",
+          "Faça pausas entre gravações longas;",
+          "Evite forçar o volume ou o tom;",
+          "Procure orientação profissional se houver dor ou rouquidão persistente.",
+        ] },
+        { type: "p", text: "Este curso oferece informação geral e não substitui avaliação fonoaudiológica ou médica." },
+        { type: "tip", text: "Se a voz falhar durante a sessão, pare e comunique a produção. Cuidado vocal também é profissionalismo." },
+      ]),
+      lesson("dub-m6-l3", "Ética, direitos e créditos", 12, [
+        { type: "p", text: "Trabalhos de dublagem envolvem imagem, texto, música e voz. Respeite autorizações, contratos e créditos antes de compartilhar ou usar o material." },
+        { type: "h", text: "Cuidados básicos" },
+        { type: "list", items: [
+          "Não compartilhe cenas sem permissão;",
+          "Leia as condições de uso e pagamento;",
+          "Preserve os créditos quando houver;",
+          "Não use a voz de outra pessoa sem autorização.",
+        ] },
+        { type: "p", text: "Em caso de dúvida, pergunte antes de publicar ou entregar o material." },
+        { type: "tip", text: "Guarde contratos e autorizações junto dos arquivos do projeto." },
+      ]),
+      lesson("dub-m6-l4", "Projeto final e próximos passos", 14, [
+        { type: "p", text: "Para concluir o curso, escolha uma cena curta, prepare o texto, grave três tentativas e selecione a melhor versão com a imagem." },
+        { type: "h", text: "Roteiro do projeto" },
+        { type: "list", items: [
+          "Analise a cena e marque pausas;",
+          "Grave com microfone e ambiente controlado;",
+          "Edite sem exagerar efeitos;",
+          "Revise com a imagem e salve uma cópia de segurança.",
+        ] },
+        { type: "p", text: "Depois do projeto, continue praticando com monólogos e diálogos. O certificado é liberado após concluir os 24 artigos e alcançar a nota mínima na prova." },
+        { type: "tip", text: "Se errar uma questão, use a dica no resultado para revisar o artigo correspondente e tente novamente." },
+      ]),
+    ],
+  },
+];
+
+export const DUBLAGEM_COURSE: Course = {
+  id: "dublagem",
+  name: "Dublagem",
+  shortTitle: "Dublagem para Cinema e Audiovisual",
+  title: "Dublagem: Voz, Técnica e Cena",
+  category: "Dublagem e áudio",
+  description:
+    "Aprenda a dar vida a personagens com voz, dicção, sincronia labial, gravação, edição e prática de cena.",
+  level: "Iniciante ao intermediário",
+  workload: "10 horas",
+  modules,
+  quiz: [
+    {
+      question: "Qual é a principal diferença entre dublagem e legendagem?",
+      options: [
+        "Dublagem substitui a fala; legendagem apresenta o texto na tela",
+        "Dublagem não usa roteiro",
+        "Legendagem sempre usa outro dublador",
+        "São exatamente a mesma coisa",
+      ],
+      answer: 0,
+      hint: "Releia como cada formato trata a fala e o texto na tela.",
+      lessonId: "dub-m1-l1",
+    },
+    {
+      question: "Qual elemento ajuda a usar o ar com mais controle na fala?",
+      options: ["Respiração diafragmática", "Gritar mais alto", "Prender a respiração", "Falar sem pausas"],
+      answer: 0,
+      hint: "Pense na expansão suave do abdômen durante a inspiração.",
+      lessonId: "dub-m2-l1",
+    },
+    {
+      question: "O que é sincronia labial?",
+      options: [
+        "Ajuste entre a fala e os movimentos da boca na imagem",
+        "A alteração do volume do microfone",
+        "A remoção de todas as pausas",
+        "A gravação sem microfone",
+      ],
+      answer: 0,
+      hint: "Observe a boca da personagem enquanto ela fala na cena.",
+      lessonId: "dub-m3-l1",
+    },
+    {
+      question: "Por que a emoção não deve ser exagerada na dublagem?",
+      options: [
+        "Porque a voz perde naturalidade",
+        "Porque a fala precisa parecer natural dentro da cena",
+        "Porque emoção não existe em dublagem",
+        "Porque o microfone não grava emoção",
+      ],
+      answer: 1,
+      hint: "Pense no comportamento e no contexto do personagem.",
+      lessonId: "dub-m3-l3",
+    },
+    {
+      question: "Para que serve o filtro antipop?",
+      options: [
+        "Reduzir estalos de consoantes como ‘p’ e ‘b’",
+        "Aumentar a emoção da voz",
+        "Substituir a edição de áudio",
+        "Melhorar a sincronia labial",
+      ],
+      answer: 0,
+      hint: "Releia os cuidados com a distância e a pronúncia junto do microfone.",
+      lessonId: "dub-m4-l3",
+    },
+    {
+      question: "Qual medida ajuda a reduzir eco no ambiente de gravação?",
+      options: [
+        "Usar cortinas e superfícies que suavizam reflexos",
+        "Gravar em uma sala vazia com muitas paredes duras",
+        "Aumentar o ventilador",
+        "Gravar bem perto da janela",
+      ],
+      answer: 0,
+      hint: "Pense em como o som se comporta em um cômodo com superfícies duras.",
+      lessonId: "dub-m4-l2",
+    },
+    {
+      question: "Qual é o objetivo do exercício de gravar o mesmo texto com duas vozes?",
+      options: [
+        "Treinar timbre, ritmo e construção de personagem",
+        "Impedir qualquer edição de áudio",
+        "Substituir a análise da cena",
+        "Gravar sem microfone",
+      ],
+      answer: 0,
+      hint: "Releia como mudar uma variável por vez no exercício de personagens.",
+      lessonId: "dub-m5-l3",
+    },
+    {
+      question: "O que fazer se houver dor ou rouquidão persistente?",
+      options: [
+        "Forçar a voz para continuar gravando",
+        "Procure orientação profissional e descanse a voz",
+        "Gravar mais alto para adaptar",
+        "Ignorar o sintoma",
+      ],
+      answer: 1,
+      hint: "Releia os hábitos de cuidado vocal e os limites deste curso.",
+      lessonId: "dub-m6-l2",
+    },
+  ],
+};
